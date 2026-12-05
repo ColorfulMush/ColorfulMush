@@ -10,7 +10,7 @@
   <img src="https://files.catbox.moe/7kdlb1.png" alt="image" width="1000" length="auto">
 </p> 
 <p align="center">
-  <img src="https://files.catbox.moe/ssq6ru.png" alt="image" width="800" length="auto">
+  <img src="https://files.catbox.moe/xk8usv.png" alt="image" width="800" length="auto">
 </p> 
 <p align="center">
   <img src="https://files.catbox.moe/7kdlb1.png" alt="image" width="1000" length="auto">
