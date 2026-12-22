@@ -1,4 +1,4 @@
-$${\color{#FDFAD8}unfinished \space test}$$
+$${\color{#FDFAD8}unfinished test}$$
 
 <p align="center">
   <img src="https://files.catbox.moe/3a3c95.png" alt="image" width="2000" length="auto">
