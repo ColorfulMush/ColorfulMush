@@ -35,10 +35,11 @@ $${\color{#FDFAD8}unfinished}$$
 <img align="left" img src="https://files.catbox.moe/lmng4c.png" alt="image" width="500" length="auto">
 
 <div align="center">
-  <p>$${\color{#FDFAD8}﹒░}$$&emsp;&emsp;&emsp;!&emsp;&emsp;&emsp;﹒$${\color{#FDFAD8}mush}$$&emsp;&emsp;$${\color{#FDFAD8}or}$$&emsp;&emsp;$${\color{#FDFAD8}derek}$$&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;$${\color{#FDFAD8}﹑ⵌ}$$
+  <p>
+    $${\color{#FDFAD8}﹒░&emsp;&emsp;&emsp;!&emsp;&emsp;&emsp;﹒mush&emsp;&emsp;or&emsp;&emsp;derek&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;}﹑ⵌ
 
    ᶻz&emsp;&emsp;&emsp;﹔&emsp;&emsp;&emsp;**5**t*e*en&emsp;&emsp;&emsp;﹔&emsp;&emsp;&emsp;*INFP*&emsp;&emsp;&emsp;﹐ **i**lmf !&emsp;&emsp;&emsp;&emsp;✶    ﹒﹒   〣
-     イ&emsp;&emsp;&emsp;*no.* 1 ৴ d3r ৴ f*i*ctkin ᶻ 𝗓
+     イ&emsp;&emsp;&emsp;*no.* 1 ৴ d3r ৴ f*i*ctkin ᶻ 𝗓}$$
 </p>
 </div>
 
