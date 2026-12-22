@@ -34,16 +34,13 @@ $${\color{#FDFAD8}unfinished}$$
 
 <img align="left" img src="https://files.catbox.moe/lmng4c.png" alt="image" width="500" length="auto">
 
-<div align="center">
-  <p>
-    ﹒░&emsp;&emsp;&emsp;!&emsp;&emsp;&emsp;﹒mush&emsp;&emsp;or&emsp;&emsp;derek&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;}﹑ⵌ
+$$\color{#FDFAD8}{\text{﹒░ \qquad ！ \qquad mu\textit{s}h or derek \qquad ﹑ⵌ}}$$
 
-   ᶻz&emsp;&emsp;&emsp;﹔&emsp;&emsp;&emsp;**5**t*e*en&emsp;&emsp;&emsp;﹔&emsp;&emsp;&emsp;*INFP*&emsp;&emsp;&emsp;﹐ **i**lmf !&emsp;&emsp;&emsp;&emsp;✶    ﹒﹒   〣
-     イ&emsp;&emsp;&emsp;*no.* 1 ৴ d3r ৴ f*i*ctkin ᶻ 𝗓
-</p>
-</div>
+$$\color{#FDFAD8}{\text{\quad ᶻz \quad ﹕ \quad \underline{5} \ t\textit{e}en \quad ﹔ \quad \textit{\underline{IN}FP} \quad ﹐ \textbf{i}lmf ! \quad ✶ \quad ﹒﹒ \quad 〣}}$$
 
-$${\color{#FDFAD8}BYI \space \space hi}$$
+$$\color{#FDFAD8}{\text{\quad \quad イ。 \qquad \textit{no.}1 ৴ d\underline{3}r ৴ f\textit{i}ctkin ᶻ 𝗓}}$$
+
+$${\color{#FDFAD8}BYI}$$
 
 <br clear="left"/>
 
@@ -51,6 +48,7 @@ $${\color{#FDFAD8}BYI \space \space hi}$$
   <img src="https://files.catbox.moe/7kdlb1.png" alt="image" width="1000" length="auto">
 </p> 
 
+not linked yet vvvv
 <p align="center">
  <a href="https://github.com">
   <img src="https://files.catbox.moe/s35ox2.png" alt="stamp" width="250" length="auto">
