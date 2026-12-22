@@ -36,14 +36,14 @@ $${\color{#FDFAD8}unfinished}$$
 
 <div align="center">
   <p>
-    $${\color{#FDFAD8}﹒░&emsp;&emsp;&emsp;!&emsp;&emsp;&emsp;﹒mush&emsp;&emsp;or&emsp;&emsp;derek&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;}﹑ⵌ
+    ﹒░&emsp;&emsp;&emsp;!&emsp;&emsp;&emsp;﹒mush&emsp;&emsp;or&emsp;&emsp;derek&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;}﹑ⵌ
 
    ᶻz&emsp;&emsp;&emsp;﹔&emsp;&emsp;&emsp;**5**t*e*en&emsp;&emsp;&emsp;﹔&emsp;&emsp;&emsp;*INFP*&emsp;&emsp;&emsp;﹐ **i**lmf !&emsp;&emsp;&emsp;&emsp;✶    ﹒﹒   〣
-     イ&emsp;&emsp;&emsp;*no.* 1 ৴ d3r ৴ f*i*ctkin ᶻ 𝗓}$$
+     イ&emsp;&emsp;&emsp;*no.* 1 ৴ d3r ৴ f*i*ctkin ᶻ 𝗓
 </p>
 </div>
 
-$${\color{#FDFAD8}BYI}$$
+$${\color{#FDFAD8}BYI \space \space hi}$$
 
 <br clear="left"/>
 
