@@ -48,17 +48,17 @@ $${\color{#FDFAD8}BYI}$$
   <img src="https://files.catbox.moe/7kdlb1.png" alt="image" width="1000" length="auto">
 </p> 
 
-not linked yet vvvv
+prns is unfinished mkay?
 <p align="center">
- <a href="https://github.com">
+ <a href="https://colorfulmvsh.straw.page">
   <img src="https://files.catbox.moe/s35ox2.png" alt="stamp" width="250" length="auto">
-</a> <a href="https://github.com">
+</a> <a href="https://rentry.co/infknowldge">
   <img src="https://files.catbox.moe/54t4br.png" alt="stamp" width="250" length="auto">
-</a> <a href="https://github.com">
+</a> <a href="https://colorfulmush.atabook.org">
   <img src="https://files.catbox.moe/4ml1ay.png" alt="stamp" width="250" length="auto">
-</a> <a href="https://github.com">
+</a> <a href="https://prnouncs.cc/@mvshlordv.">
   <img src="https://files.catbox.moe/7wwpuj.png" alt="stamp" width="250" length="auto">
-</a> <a href="https://github.com">
+</a> <a href="https://guns.lol/mvshlordv">
   <img src="https://files.catbox.moe/ri81r3.png" alt="stamp" width="250" length="auto">
 </a>
 </p>
