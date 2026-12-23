@@ -44,8 +44,9 @@ $${\color{#CD7AA9}\text {BYI}}$$
 
 $$
 \begin{gathered}
-\color{red}\text{This is the first line of a long paragraph that you want to highlight,} \\
-\color{red}\text{and you manually break it with double backslashes so it doesn't get cut off.}
+\color{#FFA0B8}\text{i have mood swings that may affect how i think about others,} \\
+\color{#FFA0B8}\text{you can just talk to me being nice and somehow you can still} \\
+\color{#FFA0B8}\text{piss me off :[} \\
 \end{gathered}
 $$
 
