@@ -42,14 +42,6 @@ $$\color{#FDFAD8}{\text{\quad \quad イ。 \qquad \textit{no.}1 ৴ d\underline{
 
 $${\color{#CD7AA9}\text {BYI}}$$
 
-$$
-\begin{gathered}
-\color{#FFA0B8}\text{i have mood swings that may affect how i think about others,} \\
-\color{#FFA0B8}\text{you can just talk to me being nice and somehow you can still} \\
-\color{#FFA0B8}\text{piss me off :[} \\
-\end{gathered}
-$$
-
 <br clear="left"/>
 
 <p align="center">
