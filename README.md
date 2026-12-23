@@ -44,8 +44,9 @@ $${\color{#CD7AA9}\text {BYI}}$$
 
 $$
 \begin{gathered}
-\color{red}\text{i have mood swings that may affects how i think aaaaaaaa} \\
-\color{red}\text{}
+\color{#FFA0B8}\text{i have mood swings that may affects how i think aaaaaaaa} \\
+\color{#FFA0B8}\text{about others, you can simply mind your own} \\
+\color{#FFA0B8}\text{business and still piss me off :(} \\
 \end{gathered}
 $$
 
