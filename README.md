@@ -42,9 +42,12 @@ $$\color{#FDFAD8}{\text{\quad \quad イ。 \qquad \textit{no.}1 ৴ d\underline{
 
 $${\color{#CD7AA9}\text {BYI}}$$
 
-$${\color{#FFA0B8}\text {I have mood swings that may affect how i think
-about others, you can do nothing but you can 
-still piss me off just cus of my mood swings. i }}$$
+$$
+\begin{gathered}
+\color{red}\text{This is the first line of a long paragraph that you want to highlight,} \\
+\color{red}\text{and you manually break it with double backslashes so it doesn't get cut off.}
+\end{gathered}
+$$
 
 <br clear="left"/>
 
