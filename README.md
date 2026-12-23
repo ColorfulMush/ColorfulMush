@@ -42,6 +42,13 @@ $$\color{#FDFAD8}{\text{\quad \quad イ。 \qquad \textit{no.}1 ৴ d\underline{
 
 $${\color{#CD7AA9}\text {BYI}}$$
 
+$$
+\begin{gathered}
+\color{red}\text{This is the first line of a long paragraph that you want to highlight,} \\
+\color{red}\text{and you manually break it with double backslashes so it doesn't get cut off.}
+\end{gathered}
+$$
+
 <br clear="left"/>
 
 <p align="center">
