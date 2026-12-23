@@ -48,7 +48,7 @@ $${\color{#FDFAD8}BYI}$$
   <img src="https://files.catbox.moe/7kdlb1.png" alt="image" width="1000" length="auto">
 </p> 
 
-prns is unfinished mkay?
+prns is unfinished + rmking straw soon mkay?
 <p align="center">
  <a href="https://colorfulmvsh.straw.page">
   <img src="https://files.catbox.moe/s35ox2.png" alt="stamp" width="250" length="auto">
