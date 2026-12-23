@@ -56,7 +56,7 @@ prns is unfinished + rmking straw soon mkay?
   <img src="https://files.catbox.moe/54t4br.png" alt="stamp" width="250" length="auto">
 </a> <a href="https://colorfulmush.atabook.org">
   <img src="https://files.catbox.moe/4ml1ay.png" alt="stamp" width="250" length="auto">
-</a> <a href="https://prnouncs.cc/@mvshlordv.">
+</a> <a href="https://pronouns.cc/@mvshlordv.">
   <img src="https://files.catbox.moe/7wwpuj.png" alt="stamp" width="250" length="auto">
 </a> <a href="https://guns.lol/mvshlordv">
   <img src="https://files.catbox.moe/ri81r3.png" alt="stamp" width="250" length="auto">
