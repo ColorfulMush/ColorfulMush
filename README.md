@@ -47,7 +47,8 @@ $$
 \color{#FFA0B8}\text{i have mood swings that may affect how i think} \\
 \color{#FFA0B8}\text{about others, you can simply mind your own} \\
 \color{#FFA0B8}\text{business and still piss me off} \\
-\color{#FFA0B8}\text{other than that, it wont permanently change my first impression} \\
+\color{#FFA0B8}\text{other than that, it wont permanently change} \\
+\color{#FFA0B8}\text{my impression of you,} \\
 \end{gathered}
 $$
 
