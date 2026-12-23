@@ -40,7 +40,9 @@ $$\color{#FDFAD8}{\text{\quad ᶻz \quad ﹕ \quad \underline{5} \ t\textit{e}en
 
 $$\color{#FDFAD8}{\text{\quad \quad イ。 \qquad \textit{no.}1 ৴ d\underline{3}r ৴ f\textit{i}ctkin ᶻ 𝗓}}$$
 
-$${\color{#CD7AA9}\text {BYI TEST}}$$
+$${\color{#CD7AA9}\text {BYI}}$$
+
+$${\color{#FFA0B8}\text {I have mood swings that may affect how i think about others, you can do nothing but you can still piss me off just cus of my mood swings. i }}$$
 
 <br clear="left"/>
 
